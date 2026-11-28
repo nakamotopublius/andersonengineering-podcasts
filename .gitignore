@@ -1,0 +1,9 @@
+# Audio belongs on the andersonengineering-media R2 bucket, not in Git.
+*.m4a
+*.mp3
+*.mp4
+*.wav
+*.aac
+*.ogg
+*.flac
+.DS_Store

@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 28 November 2026, America/New_York.
 
-51 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 551 B.
+52 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 551 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -80,6 +80,7 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 547 B | Unified Engineering: Thermodynamics and Propulsion | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-547/) | [media/ENGR-547-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-547-B-podcast.m4a) | 17.0 MB |
 | ENGR 548 B | Principles of Automatic Control | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-548/) | [media/ENGR-548-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-548-B-podcast.m4a) | 19.1 MB |
 | ENGR 549 B | Dynamics | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-549/) | [media/ENGR-549-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-549-B-podcast.m4a) | 17.1 MB |
+| ENGR 550 B | Flight Vehicle Engineering | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-550/) | [media/ENGR-550-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-550-B-podcast.m4a) | 16.1 MB |
 | ENGR 551 B | Flight Vehicle Development | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-551/) | [media/ENGR-551-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-551-B-podcast.m4a) | 16.6 MB |
 
 ## Related repositories

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-28T17:08:04-05:00",
+  "updated": "2026-11-28T17:08:45-05:00",
   "description": "Episode index for Anderson Engineering Deep Dive audio overviews. Audio files are served from the andersonengineering-media R2 bucket and are not stored in this repository.",
   "site": "https://andersonengineering.app/",
   "course_materials_repo": "https://github.com/nakamotopublius/andersonengineering",
   "audio_bucket": "andersonengineering-media",
   "audio_url_pattern": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-5XX-B-podcast.m4a",
   "course_url_pattern": "https://andersonengineering.app/engr-5xx/",
-  "episode_count": 51,
+  "episode_count": 52,
   "episodes": [
     {
       "code": "ENGR 500 B",
@@ -665,6 +665,19 @@
       "audio_bytes": 17062831,
       "audio_type": "audio/mp4",
       "r2_last_modified": "2026-11-28T17:08:02-05:00"
+    },
+    {
+      "code": "ENGR 550 B",
+      "number": 550,
+      "slug": "engr-550",
+      "title": "Flight Vehicle Engineering",
+      "area": "Aeronautics and Astronautics",
+      "course_url": "https://andersonengineering.app/engr-550/",
+      "audio_key": "media/ENGR-550-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-550-B-podcast.m4a",
+      "audio_bytes": 16107376,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-28T17:08:43-05:00"
     },
     {
       "code": "ENGR 551 B",

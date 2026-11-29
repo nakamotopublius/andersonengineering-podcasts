@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T04:33:10-05:00",
+  "updated": "2026-11-29T04:34:05-05:00",
   "description": "Episode index for Anderson Engineering Deep Dive audio overviews. Audio files are served from the andersonengineering-media R2 bucket and are not stored in this repository.",
   "site": "https://andersonengineering.app/",
   "course_materials_repo": "https://github.com/nakamotopublius/andersonengineering",
   "audio_bucket": "andersonengineering-media",
   "audio_url_pattern": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-5XX-B-podcast.m4a",
   "course_url_pattern": "https://andersonengineering.app/engr-5xx/",
-  "episode_count": 64,
+  "episode_count": 65,
   "episodes": [
     {
       "code": "ENGR 500 B",
@@ -847,6 +847,19 @@
       "audio_bytes": 16507506,
       "audio_type": "audio/mp4",
       "r2_last_modified": "2026-11-29T04:33:07-05:00"
+    },
+    {
+      "code": "ENGR 564 B",
+      "number": 564,
+      "slug": "engr-564",
+      "title": "Nuclear Detection Laboratory",
+      "area": "Nuclear Science and Engineering",
+      "course_url": "https://andersonengineering.app/engr-564/",
+      "audio_key": "media/ENGR-564-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-564-B-podcast.m4a",
+      "audio_bytes": 18148019,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T04:34:02-05:00"
     }
   ]
 }

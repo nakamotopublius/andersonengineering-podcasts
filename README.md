@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-71 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 576 B.
+81 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 580 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -99,8 +99,18 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 566 B | Dynamics and Control I | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-566/) | [media/ENGR-566-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-566-B-podcast.m4a) | 16.1 MB |
 | ENGR 567 B | Dynamics and Control II | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-567/) | [media/ENGR-567-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-567-B-podcast.m4a) | 16.9 MB |
 | ENGR 568 B | Thermal-Fluids Engineering II | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-568/) | [media/ENGR-568-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-568-B-podcast.m4a) | 19.9 MB |
+| ENGR 569 B | Design and Manufacturing I | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-569/) | [media/ENGR-569-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-569-B-podcast.m4a) | 18.6 MB |
+| ENGR 570 B | Design and Manufacturing II | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-570/) | [media/ENGR-570-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-570-B-podcast.m4a) | 17.8 MB |
+| ENGR 571 B | Numerical Computation for Mechanical Engineers | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-571/) | [media/ENGR-571-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-571-B-podcast.m4a) | 19.7 MB |
+| ENGR 572 B | Mechanical Engineering Tools | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-572/) | [media/ENGR-572-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-572-B-podcast.m4a) | 16.8 MB |
+| ENGR 573 B | Measurement and Instrumentation | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-573/) | [media/ENGR-573-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-573-B-podcast.m4a) | 18.7 MB |
+| ENGR 574 B | The Product Engineering Process | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-574/) | [media/ENGR-574-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-574-B-podcast.m4a) | 15.7 MB |
 | ENGR 575 B | Mathematics for Computer Science | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-575/) | [media/ENGR-575-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-575-B-podcast.m4a) | 17.0 MB |
 | ENGR 576 B | Introduction to Algorithms | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-576/) | [media/ENGR-576-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-576-B-podcast.m4a) | 18.0 MB |
+| ENGR 577 B | Introduction to Low-level Programming in C and Assembly | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-577/) | [media/ENGR-577-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-577-B-podcast.m4a) | 18.5 MB |
+| ENGR 578 B | Computation Structures | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-578/) | [media/ENGR-578-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-578-B-podcast.m4a) | 19.2 MB |
+| ENGR 579 B | Signal Processing | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-579/) | [media/ENGR-579-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-579-B-podcast.m4a) | 16.9 MB |
+| ENGR 580 B | Engineering for Impact | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-580/) | [media/ENGR-580-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-580-B-podcast.m4a) | 15.0 MB |
 
 ## Related repositories
 

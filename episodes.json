@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T07:19:22-05:00",
+  "updated": "2026-11-29T10:00:42-05:00",
   "description": "Episode index for Anderson Engineering Deep Dive audio overviews. Audio files are served from the andersonengineering-media R2 bucket and are not stored in this repository.",
   "site": "https://andersonengineering.app/",
   "course_materials_repo": "https://github.com/nakamotopublius/andersonengineering",
   "audio_bucket": "andersonengineering-media",
   "audio_url_pattern": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-5XX-B-podcast.m4a",
   "course_url_pattern": "https://andersonengineering.app/engr-5xx/",
-  "episode_count": 71,
+  "episode_count": 81,
   "episodes": [
     {
       "code": "ENGR 500 B",
@@ -914,6 +914,84 @@
       "r2_last_modified": "2026-11-29T06:49:55-05:00"
     },
     {
+      "code": "ENGR 569 B",
+      "number": 569,
+      "slug": "engr-569",
+      "title": "Design and Manufacturing I",
+      "area": "Mechanical Engineering",
+      "course_url": "https://andersonengineering.app/engr-569/",
+      "audio_key": "media/ENGR-569-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-569-B-podcast.m4a",
+      "audio_bytes": 18576206,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:20-05:00"
+    },
+    {
+      "code": "ENGR 570 B",
+      "number": 570,
+      "slug": "engr-570",
+      "title": "Design and Manufacturing II",
+      "area": "Mechanical Engineering",
+      "course_url": "https://andersonengineering.app/engr-570/",
+      "audio_key": "media/ENGR-570-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-570-B-podcast.m4a",
+      "audio_bytes": 17842536,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:21-05:00"
+    },
+    {
+      "code": "ENGR 571 B",
+      "number": 571,
+      "slug": "engr-571",
+      "title": "Numerical Computation for Mechanical Engineers",
+      "area": "Mechanical Engineering",
+      "course_url": "https://andersonengineering.app/engr-571/",
+      "audio_key": "media/ENGR-571-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-571-B-podcast.m4a",
+      "audio_bytes": 19679243,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:23-05:00"
+    },
+    {
+      "code": "ENGR 572 B",
+      "number": 572,
+      "slug": "engr-572",
+      "title": "Mechanical Engineering Tools",
+      "area": "Mechanical Engineering",
+      "course_url": "https://andersonengineering.app/engr-572/",
+      "audio_key": "media/ENGR-572-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-572-B-podcast.m4a",
+      "audio_bytes": 16821257,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:24-05:00"
+    },
+    {
+      "code": "ENGR 573 B",
+      "number": 573,
+      "slug": "engr-573",
+      "title": "Measurement and Instrumentation",
+      "area": "Mechanical Engineering",
+      "course_url": "https://andersonengineering.app/engr-573/",
+      "audio_key": "media/ENGR-573-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-573-B-podcast.m4a",
+      "audio_bytes": 18693601,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:25-05:00"
+    },
+    {
+      "code": "ENGR 574 B",
+      "number": 574,
+      "slug": "engr-574",
+      "title": "The Product Engineering Process",
+      "area": "Mechanical Engineering",
+      "course_url": "https://andersonengineering.app/engr-574/",
+      "audio_key": "media/ENGR-574-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-574-B-podcast.m4a",
+      "audio_bytes": 15698181,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:26-05:00"
+    },
+    {
       "code": "ENGR 575 B",
       "number": 575,
       "slug": "engr-575",
@@ -938,6 +1016,58 @@
       "audio_bytes": 18025170,
       "audio_type": "audio/mp4",
       "r2_last_modified": "2026-11-29T07:17:19-05:00"
+    },
+    {
+      "code": "ENGR 577 B",
+      "number": 577,
+      "slug": "engr-577",
+      "title": "Introduction to Low-level Programming in C and Assembly",
+      "area": "Electrical Engineering and Computer Science",
+      "course_url": "https://andersonengineering.app/engr-577/",
+      "audio_key": "media/ENGR-577-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-577-B-podcast.m4a",
+      "audio_bytes": 18512867,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:27-05:00"
+    },
+    {
+      "code": "ENGR 578 B",
+      "number": 578,
+      "slug": "engr-578",
+      "title": "Computation Structures",
+      "area": "Electrical Engineering and Computer Science",
+      "course_url": "https://andersonengineering.app/engr-578/",
+      "audio_key": "media/ENGR-578-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-578-B-podcast.m4a",
+      "audio_bytes": 19190150,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:28-05:00"
+    },
+    {
+      "code": "ENGR 579 B",
+      "number": 579,
+      "slug": "engr-579",
+      "title": "Signal Processing",
+      "area": "Electrical Engineering and Computer Science",
+      "course_url": "https://andersonengineering.app/engr-579/",
+      "audio_key": "media/ENGR-579-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-579-B-podcast.m4a",
+      "audio_bytes": 16858814,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:29-05:00"
+    },
+    {
+      "code": "ENGR 580 B",
+      "number": 580,
+      "slug": "engr-580",
+      "title": "Engineering for Impact",
+      "area": "Electrical Engineering and Computer Science",
+      "course_url": "https://andersonengineering.app/engr-580/",
+      "audio_key": "media/ENGR-580-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-580-B-podcast.m4a",
+      "audio_bytes": 14989839,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T09:59:30-05:00"
     }
   ]
 }

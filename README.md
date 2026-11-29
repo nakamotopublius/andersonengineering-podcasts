@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-65 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 564 B.
+66 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 565 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -95,6 +95,7 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 562 B | Fission Energy Systems | Nuclear Science and Engineering | [Course page](https://andersonengineering.app/engr-562/) | [media/ENGR-562-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-562-B-podcast.m4a) | 17.6 MB |
 | ENGR 563 B | Fusion Energy | Nuclear Science and Engineering | [Course page](https://andersonengineering.app/engr-563/) | [media/ENGR-563-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-563-B-podcast.m4a) | 16.5 MB |
 | ENGR 564 B | Nuclear Detection Laboratory | Nuclear Science and Engineering | [Course page](https://andersonengineering.app/engr-564/) | [media/ENGR-564-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-564-B-podcast.m4a) | 18.1 MB |
+| ENGR 565 B | Mechanics and Materials II | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-565/) | [media/ENGR-565-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-565-B-podcast.m4a) | 17.2 MB |
 
 ## Related repositories
 

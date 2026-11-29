@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-87 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 586 B.
+92 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 591 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -117,6 +117,11 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 584 B | Fundamentals of Ecology | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-584/) | [media/ENGR-584-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-584-B-podcast.m4a) | 17.8 MB |
 | ENGR 585 B | Fluid Mechanics | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-585/) | [media/ENGR-585-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-585-B-podcast.m4a) | 16.7 MB |
 | ENGR 586 B | Transport Processes in the Environment I | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-586/) | [media/ENGR-586-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-586-B-podcast.m4a) | 12.6 MB |
+| ENGR 587 B | Chemicals in the Environment | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-587/) | [media/ENGR-587-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-587-B-podcast.m4a) | 17.7 MB |
+| ENGR 588 B | Traveling Research Environmental eXperience (TREX): Fieldwork | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-588/) | [media/ENGR-588-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-588-B-podcast.m4a) | 15.8 MB |
+| ENGR 589 B | Environmental Biology Laboratory | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-589/) | [media/ENGR-589-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-589-B-podcast.m4a) | 17.8 MB |
+| ENGR 590 B | Environmental Fluid Mechanics Lab | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-590/) | [media/ENGR-590-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-590-B-podcast.m4a) | 19.0 MB |
+| ENGR 591 B | Water and Air Quality Laboratory | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-591/) | [media/ENGR-591-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-591-B-podcast.m4a) | 10.3 MB |
 
 ## Related repositories
 

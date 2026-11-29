@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T12:21:02-05:00",
+  "updated": "2026-11-29T13:37:46-05:00",
   "description": "Episode index for Anderson Engineering Deep Dive audio overviews. Audio files are served from the andersonengineering-media R2 bucket and are not stored in this repository.",
   "site": "https://andersonengineering.app/",
   "course_materials_repo": "https://github.com/nakamotopublius/andersonengineering",
   "audio_bucket": "andersonengineering-media",
   "audio_url_pattern": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-5XX-B-podcast.m4a",
   "course_url_pattern": "https://andersonengineering.app/engr-5xx/",
-  "episode_count": 87,
+  "episode_count": 92,
   "episodes": [
     {
       "code": "ENGR 500 B",
@@ -1146,6 +1146,71 @@
       "audio_bytes": 12550238,
       "audio_type": "audio/mp4",
       "r2_last_modified": "2026-11-29T12:19:43-05:00"
+    },
+    {
+      "code": "ENGR 587 B",
+      "number": 587,
+      "slug": "engr-587",
+      "title": "Chemicals in the Environment",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-587/",
+      "audio_key": "media/ENGR-587-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-587-B-podcast.m4a",
+      "audio_bytes": 17721230,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T13:32:29-05:00"
+    },
+    {
+      "code": "ENGR 588 B",
+      "number": 588,
+      "slug": "engr-588",
+      "title": "Traveling Research Environmental eXperience (TREX): Fieldwork",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-588/",
+      "audio_key": "media/ENGR-588-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-588-B-podcast.m4a",
+      "audio_bytes": 15765460,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T13:33:07-05:00"
+    },
+    {
+      "code": "ENGR 589 B",
+      "number": 589,
+      "slug": "engr-589",
+      "title": "Environmental Biology Laboratory",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-589/",
+      "audio_key": "media/ENGR-589-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-589-B-podcast.m4a",
+      "audio_bytes": 17759122,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T13:35:30-05:00"
+    },
+    {
+      "code": "ENGR 590 B",
+      "number": 590,
+      "slug": "engr-590",
+      "title": "Environmental Fluid Mechanics Lab",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-590/",
+      "audio_key": "media/ENGR-590-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-590-B-podcast.m4a",
+      "audio_bytes": 19020526,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T13:36:07-05:00"
+    },
+    {
+      "code": "ENGR 591 B",
+      "number": 591,
+      "slug": "engr-591",
+      "title": "Water and Air Quality Laboratory",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-591/",
+      "audio_key": "media/ENGR-591-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-591-B-podcast.m4a",
+      "audio_bytes": 10274946,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T13:36:44-05:00"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T10:00:42-05:00",
+  "updated": "2026-11-29T11:13:29-05:00",
   "description": "Episode index for Anderson Engineering Deep Dive audio overviews. Audio files are served from the andersonengineering-media R2 bucket and are not stored in this repository.",
   "site": "https://andersonengineering.app/",
   "course_materials_repo": "https://github.com/nakamotopublius/andersonengineering",
   "audio_bucket": "andersonengineering-media",
   "audio_url_pattern": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-5XX-B-podcast.m4a",
   "course_url_pattern": "https://andersonengineering.app/engr-5xx/",
-  "episode_count": 81,
+  "episode_count": 82,
   "episodes": [
     {
       "code": "ENGR 500 B",
@@ -1068,6 +1068,19 @@
       "audio_bytes": 14989839,
       "audio_type": "audio/mp4",
       "r2_last_modified": "2026-11-29T09:59:30-05:00"
+    },
+    {
+      "code": "ENGR 581 B",
+      "number": 581,
+      "slug": "engr-581",
+      "title": "Probability: Concepts and Applications",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-581/",
+      "audio_key": "media/ENGR-581-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-581-B-podcast.m4a",
+      "audio_bytes": 20139116,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T11:12:23-05:00"
     }
   ]
 }

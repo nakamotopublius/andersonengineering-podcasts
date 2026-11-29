@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-63 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 562 B.
+64 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 563 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -93,6 +93,7 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 560 B | Social Problems of Nuclear Energy | Nuclear Science and Engineering | [Course page](https://andersonengineering.app/engr-560/) | [media/ENGR-560-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-560-B-podcast.m4a) | 17.8 MB |
 | ENGR 561 B | Neutron Physics and Radiation Transport | Nuclear Science and Engineering | [Course page](https://andersonengineering.app/engr-561/) | [media/ENGR-561-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-561-B-podcast.m4a) | 18.6 MB |
 | ENGR 562 B | Fission Energy Systems | Nuclear Science and Engineering | [Course page](https://andersonengineering.app/engr-562/) | [media/ENGR-562-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-562-B-podcast.m4a) | 17.6 MB |
+| ENGR 563 B | Fusion Energy | Nuclear Science and Engineering | [Course page](https://andersonengineering.app/engr-563/) | [media/ENGR-563-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-563-B-podcast.m4a) | 16.5 MB |
 
 ## Related repositories
 

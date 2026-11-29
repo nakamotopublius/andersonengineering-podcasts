@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-82 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 581 B.
+87 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 586 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -112,6 +112,11 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 579 B | Signal Processing | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-579/) | [media/ENGR-579-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-579-B-podcast.m4a) | 16.9 MB |
 | ENGR 580 B | Engineering for Impact | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-580/) | [media/ENGR-580-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-580-B-podcast.m4a) | 15.0 MB |
 | ENGR 581 B | Probability: Concepts and Applications | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-581/) | [media/ENGR-581-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-581-B-podcast.m4a) | 20.1 MB |
+| ENGR 582 B | Introduction to Environmental Data Analysis | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-582/) | [media/ENGR-582-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-582-B-podcast.m4a) | 16.9 MB |
+| ENGR 583 B | Senior Civil and Environmental Engineering Design | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-583/) | [media/ENGR-583-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-583-B-podcast.m4a) | 18.4 MB |
+| ENGR 584 B | Fundamentals of Ecology | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-584/) | [media/ENGR-584-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-584-B-podcast.m4a) | 17.8 MB |
+| ENGR 585 B | Fluid Mechanics | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-585/) | [media/ENGR-585-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-585-B-podcast.m4a) | 16.7 MB |
+| ENGR 586 B | Transport Processes in the Environment I | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-586/) | [media/ENGR-586-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-586-B-podcast.m4a) | 12.6 MB |
 
 ## Related repositories
 

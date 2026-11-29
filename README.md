@@ -24,9 +24,9 @@ Listen from the course page, or use the audio links in the index below.
 
 Machine-readable copy: [episodes.json](episodes.json).
 
-The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 28 November 2026, America/New_York.
+The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-52 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 551 B.
+53 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 552 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -82,6 +82,7 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 549 B | Dynamics | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-549/) | [media/ENGR-549-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-549-B-podcast.m4a) | 17.1 MB |
 | ENGR 550 B | Flight Vehicle Engineering | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-550/) | [media/ENGR-550-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-550-B-podcast.m4a) | 16.1 MB |
 | ENGR 551 B | Flight Vehicle Development | Aeronautics and Astronautics | [Course page](https://andersonengineering.app/engr-551/) | [media/ENGR-551-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-551-B-podcast.m4a) | 16.6 MB |
+| ENGR 552 B | Mechanics of Materials | Materials Science and Engineering | [Course page](https://andersonengineering.app/engr-552/) | [media/ENGR-552-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-552-B-podcast.m4a) | 18.9 MB |
 
 ## Related repositories
 

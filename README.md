@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-92 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 591 B.
+101 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 600 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -122,6 +122,15 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 589 B | Environmental Biology Laboratory | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-589/) | [media/ENGR-589-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-589-B-podcast.m4a) | 17.8 MB |
 | ENGR 590 B | Environmental Fluid Mechanics Lab | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-590/) | [media/ENGR-590-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-590-B-podcast.m4a) | 19.0 MB |
 | ENGR 591 B | Water and Air Quality Laboratory | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-591/) | [media/ENGR-591-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-591-B-podcast.m4a) | 10.3 MB |
+| ENGR 592 B | Mechanics of Materials | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-592/) | [media/ENGR-592-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-592-B-podcast.m4a) | 17.5 MB |
+| ENGR 593 B | Structural Mechanics and Design | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-593/) | [media/ENGR-593-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-593-B-podcast.m4a) | 16.0 MB |
+| ENGR 594 B | Solid Mechanics | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-594/) | [media/ENGR-594-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-594-B-podcast.m4a) | 18.9 MB |
+| ENGR 595 B | Introduction to Structural Design | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-595/) | [media/ENGR-595-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-595-B-podcast.m4a) | 17.7 MB |
+| ENGR 596 B | Sensing and Intelligent Systems | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-596/) | [media/ENGR-596-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-596-B-podcast.m4a) | 15.4 MB |
+| ENGR 597 B | Modeling and Decision-Making for Sustainability | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-597/) | [media/ENGR-597-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-597-B-podcast.m4a) | 10.8 MB |
+| ENGR 598 B | Introduction to Network Models | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-598/) | [media/ENGR-598-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-598-B-podcast.m4a) | 17.5 MB |
+| ENGR 599 B | Transportation: Foundations and Methods | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-599/) | [media/ENGR-599-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-599-B-podcast.m4a) | 15.5 MB |
+| ENGR 600 B | Optimization Methods in Business Analytics | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-600/) | [media/ENGR-600-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-600-B-podcast.m4a) | 16.4 MB |
 
 ## Related repositories
 

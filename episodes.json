@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T13:37:46-05:00",
+  "updated": "2026-11-29T14:49:19-05:00",
   "description": "Episode index for Anderson Engineering Deep Dive audio overviews. Audio files are served from the andersonengineering-media R2 bucket and are not stored in this repository.",
   "site": "https://andersonengineering.app/",
   "course_materials_repo": "https://github.com/nakamotopublius/andersonengineering",
   "audio_bucket": "andersonengineering-media",
   "audio_url_pattern": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-5XX-B-podcast.m4a",
   "course_url_pattern": "https://andersonengineering.app/engr-5xx/",
-  "episode_count": 92,
+  "episode_count": 101,
   "episodes": [
     {
       "code": "ENGR 500 B",
@@ -1211,6 +1211,123 @@
       "audio_bytes": 10274946,
       "audio_type": "audio/mp4",
       "r2_last_modified": "2026-11-29T13:36:44-05:00"
+    },
+    {
+      "code": "ENGR 592 B",
+      "number": 592,
+      "slug": "engr-592",
+      "title": "Mechanics of Materials",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-592/",
+      "audio_key": "media/ENGR-592-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-592-B-podcast.m4a",
+      "audio_bytes": 17459597,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:42:33-05:00"
+    },
+    {
+      "code": "ENGR 593 B",
+      "number": 593,
+      "slug": "engr-593",
+      "title": "Structural Mechanics and Design",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-593/",
+      "audio_key": "media/ENGR-593-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-593-B-podcast.m4a",
+      "audio_bytes": 16000212,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:43:11-05:00"
+    },
+    {
+      "code": "ENGR 594 B",
+      "number": 594,
+      "slug": "engr-594",
+      "title": "Solid Mechanics",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-594/",
+      "audio_key": "media/ENGR-594-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-594-B-podcast.m4a",
+      "audio_bytes": 18851393,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:43:50-05:00"
+    },
+    {
+      "code": "ENGR 595 B",
+      "number": 595,
+      "slug": "engr-595",
+      "title": "Introduction to Structural Design",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-595/",
+      "audio_key": "media/ENGR-595-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-595-B-podcast.m4a",
+      "audio_bytes": 17672861,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:44:42-05:00"
+    },
+    {
+      "code": "ENGR 596 B",
+      "number": 596,
+      "slug": "engr-596",
+      "title": "Sensing and Intelligent Systems",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-596/",
+      "audio_key": "media/ENGR-596-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-596-B-podcast.m4a",
+      "audio_bytes": 15433109,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:45:19-05:00"
+    },
+    {
+      "code": "ENGR 597 B",
+      "number": 597,
+      "slug": "engr-597",
+      "title": "Modeling and Decision-Making for Sustainability",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-597/",
+      "audio_key": "media/ENGR-597-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-597-B-podcast.m4a",
+      "audio_bytes": 10761629,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:45:56-05:00"
+    },
+    {
+      "code": "ENGR 598 B",
+      "number": 598,
+      "slug": "engr-598",
+      "title": "Introduction to Network Models",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-598/",
+      "audio_key": "media/ENGR-598-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-598-B-podcast.m4a",
+      "audio_bytes": 17501448,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:47:19-05:00"
+    },
+    {
+      "code": "ENGR 599 B",
+      "number": 599,
+      "slug": "engr-599",
+      "title": "Transportation: Foundations and Methods",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-599/",
+      "audio_key": "media/ENGR-599-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-599-B-podcast.m4a",
+      "audio_bytes": 15527288,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:48:11-05:00"
+    },
+    {
+      "code": "ENGR 600 B",
+      "number": 600,
+      "slug": "engr-600",
+      "title": "Optimization Methods in Business Analytics",
+      "area": "Civil and Environmental Engineering",
+      "course_url": "https://andersonengineering.app/engr-600/",
+      "audio_key": "media/ENGR-600-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-600-B-podcast.m4a",
+      "audio_bytes": 16425202,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-11-29T14:48:48-05:00"
     }
   ]
 }

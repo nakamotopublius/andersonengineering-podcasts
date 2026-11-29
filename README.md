@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
 
-69 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 568 B.
+70 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 575 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -99,6 +99,7 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 566 B | Dynamics and Control I | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-566/) | [media/ENGR-566-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-566-B-podcast.m4a) | 16.1 MB |
 | ENGR 567 B | Dynamics and Control II | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-567/) | [media/ENGR-567-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-567-B-podcast.m4a) | 16.9 MB |
 | ENGR 568 B | Thermal-Fluids Engineering II | Mechanical Engineering | [Course page](https://andersonengineering.app/engr-568/) | [media/ENGR-568-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-568-B-podcast.m4a) | 19.9 MB |
+| ENGR 575 B | Mathematics for Computer Science | Electrical Engineering and Computer Science | [Course page](https://andersonengineering.app/engr-575/) | [media/ENGR-575-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-575-B-podcast.m4a) | 17.0 MB |
 
 ## Related repositories
 

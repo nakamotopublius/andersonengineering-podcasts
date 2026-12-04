@@ -26,7 +26,7 @@ Machine-readable copy: [episodes.json](episodes.json).
 
 The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 3 December 2026, America/New_York.
 
-102 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 604 B.
+103 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 605 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -132,6 +132,7 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 599 B | Transportation: Foundations and Methods | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-599/) | [media/ENGR-599-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-599-B-podcast.m4a) | 15.5 MB |
 | ENGR 600 B | Optimization Methods in Business Analytics | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-600/) | [media/ENGR-600-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-600-B-podcast.m4a) | 16.4 MB |
 | ENGR 604 B | Eclipses and the Buenos Aires Sky: Celestial Mechanics for Engineers | Continuing Education | [Course page](https://andersonengineering.app/engr-604/) | [media/ENGR-604-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-604-B-podcast.m4a) | 16.5 MB |
+| ENGR 605 B | The Riemann Hypothesis for Engineers: Zeta Zeros, Prime Spectra and a Recent Claimed Reduction | Continuing Education | [Course page](https://andersonengineering.app/engr-605/) | [media/ENGR-605-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-605-B-podcast.m4a) | 19.3 MB |
 
 ## Related repositories
 

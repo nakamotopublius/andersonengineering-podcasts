@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-03T19:21:11-05:00",
+  "updated": "2026-12-03T19:45:00-05:00",
   "description": "Episode index for Anderson Engineering Deep Dive audio overviews. Audio files are served from the andersonengineering-media R2 bucket and are not stored in this repository.",
   "site": "https://andersonengineering.app/",
   "course_materials_repo": "https://github.com/nakamotopublius/andersonengineering",
   "audio_bucket": "andersonengineering-media",
   "audio_url_pattern": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-5XX-B-podcast.m4a",
   "course_url_pattern": "https://andersonengineering.app/engr-5xx/",
-  "episode_count": 102,
+  "episode_count": 103,
   "episodes": [
     {
       "code": "ENGR 500 B",
@@ -1341,6 +1341,19 @@
       "audio_bytes": 16531996,
       "audio_type": "audio/mp4",
       "r2_last_modified": "2026-12-03T18:49:51-05:00"
+    },
+    {
+      "code": "ENGR 605 B",
+      "number": 605,
+      "slug": "engr-605",
+      "title": "The Riemann Hypothesis for Engineers: Zeta Zeros, Prime Spectra and a Recent Claimed Reduction",
+      "area": "Continuing Education",
+      "course_url": "https://andersonengineering.app/engr-605/",
+      "audio_key": "media/ENGR-605-B-podcast.m4a",
+      "audio_url": "https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-605-B-podcast.m4a",
+      "audio_bytes": 19342086,
+      "audio_type": "audio/mp4",
+      "r2_last_modified": "2026-12-03T19:24:30-05:00"
     }
   ]
 }

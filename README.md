@@ -24,9 +24,9 @@ Listen from the course page, or use the audio links in the index below.
 
 Machine-readable copy: [episodes.json](episodes.json).
 
-The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 29 November 2026, America/New_York.
+The list below is built from the live andersonengineering.app catalog (`courses.json` and `ex.json` in the site repository) and from objects confirmed present on the `andersonengineering-media` R2 public media host. It includes only episodes whose audio file was confirmed present. It does not invent episodes. Checked on 3 December 2026, America/New_York.
 
-101 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 600 B.
+102 Deep Dive episodes are listed, covering ENGR 500 B through ENGR 604 B.
 
 | Code | Title | Area | Course | Audio | Size |
 | --- | --- | --- | --- | --- | --- |
@@ -131,6 +131,7 @@ The list below is built from the live andersonengineering.app catalog (`courses.
 | ENGR 598 B | Introduction to Network Models | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-598/) | [media/ENGR-598-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-598-B-podcast.m4a) | 17.5 MB |
 | ENGR 599 B | Transportation: Foundations and Methods | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-599/) | [media/ENGR-599-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-599-B-podcast.m4a) | 15.5 MB |
 | ENGR 600 B | Optimization Methods in Business Analytics | Civil and Environmental Engineering | [Course page](https://andersonengineering.app/engr-600/) | [media/ENGR-600-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-600-B-podcast.m4a) | 16.4 MB |
+| ENGR 604 B | Eclipses and the Buenos Aires Sky: Celestial Mechanics for Engineers | Continuing Education | [Course page](https://andersonengineering.app/engr-604/) | [media/ENGR-604-B-podcast.m4a](https://pub-94beb585b36c4794abf06c381c8b4ae2.r2.dev/media/ENGR-604-B-podcast.m4a) | 16.5 MB |
 
 ## Related repositories
 
